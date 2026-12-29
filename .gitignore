@@ -11,3 +11,7 @@ venv/
 .DS_Store
 reports/figures/
 exports/
+node_modules/
+.ipynb_checkpoints/
+.tmp/
+Untitled.ipynb
